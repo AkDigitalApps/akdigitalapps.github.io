@@ -329,7 +329,7 @@
       });
       langToggle.textContent = lang === "en" ? "English" : "ગુજરાતી";
     }
-    langToggle.addEventListener("click", () => applyLang(currentLang === "en" ? "gu" : "en"));
+    langToggle.addEventListener("click", () => applyLang(currentLang === "gu" ? "en" : "gu"));
 
     let selectedStars = 5;
     const starBtns = document.querySelectorAll(".star-btn");

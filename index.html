@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="gu">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -166,7 +166,6 @@
       <div class="brand">AK <span>Digital Studio</span></div>
       <nav>
         <a href="#downloads" data-i18n="nav_dl">Downloads</a>
-        <a href="#pricing" data-i18n="nav_plans">Plans</a>
         <a href="#ratings" data-i18n="nav_rate">Ratings</a>
         <a href="#privacy" data-i18n="nav_priv">Privacy</a>
         <a href="#terms" data-i18n="nav_terms">Terms & IP</a>
@@ -276,11 +275,6 @@
         dl_android: "Download Android (APK)", dl_win: "Windows (Coming Soon)", dl_mac: "macOS (Coming Soon)",
         plans_title: "Plans & Recharge",
         plans_note: "3 free trials are included. After the 3 free trials, recharge or upgrade directly inside the app.",
-        mo: "month", yr: "year",
-        p1_title: "Monthly Single", p1_desc: "For 1 Android or 1 Windows device.",
-        p2_title: "Monthly Dual", p2_desc: "For 1 Windows + 1 Android device.",
-        p3_title: "Yearly Single", p3_desc: "For 1 Android or 1 Windows device.",
-        p4_title: "Yearly Dual", p4_desc: "For 1 Windows + 1 Android device.",
         rate_title: "User Ratings & Reviews",
         lbl_name: "Your Name", lbl_stars: "Select Rating (1 to 5 Stars)",
         lbl_comment: "Your Review / Feedback", btn_submit: "Submit Review",
@@ -306,11 +300,6 @@
         dl_android: "Download Android (APK)", dl_win: "Windows (ટૂંક સમયમાં)", dl_mac: "macOS (ટૂંક સમયમાં)",
         plans_title: "પ્લાન અને રિચાર્જ",
         plans_note: "3 ફ્રી ટ્રાયલ મળે છે. 3 ફ્રી ટ્રાયલ પૂરા થયા પછી એપની અંદરથી જ રિચાર્જ / પરચેસ કરી શકાશે.",
-        mo: "મહિને", yr: "વર્ષ",
-        p1_title: "Monthly Single", p1_desc: "1 Android અથવા 1 Windows ડિવાઈસ માટે.",
-        p2_title: "Monthly Dual", p2_desc: "1 Windows + 1 Android ડિવાઈસ માટે.",
-        p3_title: "Yearly Single", p3_desc: "1 Android અથવા 1 Windows ડિવાઈસ માટે.",
-        p4_title: "Yearly Dual", p4_desc: "1 Windows + 1 Android ડિવાઈસ માટે.",
         rate_title: "યુઝર રેટિંગ અને રિવ્યુ",
         lbl_name: "તમારું નામ", lbl_stars: "રેટિંગ પસંદ કરો (1 થી 5 સ્ટાર)",
         lbl_comment: "તમારો રિવ્યુ / પ્રતિભાવ", btn_submit: "રિવ્યુ મોકલો",
@@ -329,7 +318,7 @@
       }
     };
 
-    let currentLang = "gu";
+    let currentLang = "en";
     const langToggle = document.getElementById("langToggle");
     function applyLang(lang) {
       currentLang = lang;
@@ -338,9 +327,9 @@
         const key = el.getAttribute("data-i18n");
         if (dict[lang][key]) el.textContent = dict[lang][key];
       });
-      langToggle.textContent = lang === "gu" ? "English" : "ગુજરાતી";
+      langToggle.textContent = lang === "en" ? "English" : "ગુજરાતી";
     }
-    langToggle.addEventListener("click", () => applyLang(currentLang === "gu" ? "en" : "gu"));
+    langToggle.addEventListener("click", () => applyLang(currentLang === "en" ? "gu" : "en"));
 
     let selectedStars = 5;
     const starBtns = document.querySelectorAll(".star-btn");

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AK Digital Studio — Video Pitch Tempo Changer</title>
+  <title>AK Digital Apps — Video Pitch Tempo Changer</title>
   <style>
     :root {
       --bg: #0b1120;
@@ -163,7 +163,7 @@
 <body>
   <header>
     <div class="nav-wrap">
-      <div class="brand">AK <span>Digital Studio</span></div>
+      <div class="brand">AK <span>Digital Apps</span></div>
       <nav>
         <a href="#downloads" data-i18n="nav_dl">Downloads</a>
         <a href="#ratings" data-i18n="nav_rate">Ratings</a>
@@ -327,7 +327,7 @@
         const key = el.getAttribute("data-i18n");
         if (dict[lang][key]) el.textContent = dict[lang][key];
       });
-      langToggle.textContent = lang === "en" ? "English" : "ગુજરાતી";
+      langToggle.textContent = lang === "gu" ? "English" : "ગુજરાતી";
     }
     langToggle.addEventListener("click", () => applyLang(currentLang === "gu" ? "en" : "gu"));
 

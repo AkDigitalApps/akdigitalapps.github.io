@@ -98,6 +98,33 @@
       border-radius: 16px;
       padding: 32px 24px;
       margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .hero-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .hero-logo {
+      flex-shrink: 0;
+      width: 104px;
+      height: 104px;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 18px;
+      }
+      .hero-logo {
+        width: 84px;
+        height: 84px;
+      }
     }
     .badge {
       display: inline-block;
@@ -211,18 +238,20 @@
   </header>
 
   <main class="container">
-    <section class="hero" style="position:relative;">
-      <img src="logo_1024.png" alt="Video Pitch Tempo Changer" style="position:absolute;top:24px;right:24px;width:104px;height:104px;border-radius:14px;object-fit:cover;">
-      <div class="badge" data-i18n="badge">AK Digital Apps • Media & Software Tools</div>
-      <h1 data-i18n="hero_title">Video Pitch Tempo Changer</h1>
-      <p data-i18n="hero_desc">
-        Video and audio pitch, tempo, and media tools for Android, Windows, and macOS. Get 3 free trials after installation, with in-app purchase afterwards.
-      </p>
-      <div id="downloads" class="btn-row">
-        <a class="btn green" href="https://drive.google.com/file/d/1TuKE-4rDftqAmysxcTbhgFtYrXRQlocH/view?usp=sharing" download data-i18n="dl_android">Download Android (APK)</a>
-        <a class="btn" href="https://drive.google.com/file/d/1FWAf3IybRJqTGKEEYPNZarQOaP7tff2d/view?usp=sharing" data-i18n="dl_win">Downloads Windows (EXE)</a>
-        <a class="btn secondary" href="#pricing" data-i18n="dl_mac">macOS (Coming Soon)</a>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge" data-i18n="badge">AK Digital Apps • Media & Software Tools</div>
+        <h1 data-i18n="hero_title">Video Pitch Tempo Changer</h1>
+        <p data-i18n="hero_desc">
+          Video and audio pitch, tempo, and media tools for Android, Windows, and macOS. Get 3 free trials after installation, with in-app purchase afterwards.
+        </p>
+        <div id="downloads" class="btn-row">
+          <a class="btn green" href="https://drive.google.com/file/d/1TuKE-4rDftqAmysxcTbhgFtYrXRQlocH/view?usp=sharing" download data-i18n="dl_android">Download Android (APK)</a>
+          <a class="btn" href="https://drive.google.com/file/d/1FWAf3IybRJqTGKEEYPNZarQOaP7tff2d/view?usp=sharing" data-i18n="dl_win">Downloads Windows (EXE)</a>
+          <a class="btn secondary" href="#pricing" data-i18n="dl_mac">macOS (Coming Soon)</a>
+        </div>
       </div>
+      <img src="logo_1024.png" alt="Video Pitch Tempo Changer" class="hero-logo">
     </section>
 
     <section id="pricing">
